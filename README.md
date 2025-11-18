@@ -1,4 +1,6 @@
 # Chess-using-arduino
+platform link:"https://wokwi.com/projects/442629526380624897"
+
 ♟️ Arduino Chess Game for OLED (SSD1306)
 
 This project implements a complete, two-player chess game on an Arduino microcontroller, using an SSD1306 OLED display for the graphical interface and physical buttons for user input.
