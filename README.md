@@ -24,90 +24,9 @@ Interactive Controls: Uses five dedicated buttons for cursor movement and piece 
 Player Turn Indication: Displays the current player's turn status.
 
 🛠️ Hardware Requirements
+<img width="1592" height="669" alt="image" src="https://github.com/user-attachments/assets/b9572731-de0c-4975-8e49-8f873f3c9c5e" />
 
-This code is designed for an Arduino board (e.g., Uno, Nano) and an external I2C OLED display.
-
-Component
-
-Quantity
-
-Notes
-
-Arduino Board
-
-1
-
-Any compatible board.
-
-SSD1306 OLED
-
-1
-
-128x64 pixel, I2C interface (address 0x3C assumed).
-
-Momentary Buttons
-
-5
-
-For UP, DOWN, LEFT, RIGHT, and SELECT inputs.
-
-Connecting Wires
-
--
-
-Jumper wires.
-
-🔌 Wiring Diagram
-
-The I/O pins defined in the code must be wired as follows:
-
-Arduino Pin
-
-Function
-
-Wiring Details
-
-A4 (SDA)
-
-OLED Data
-
-Connect to the OLED's SDA pin.
-
-A5 (SCL)
-
-OLED Clock
-
-Connect to the OLED's SCL pin.
-
-6
-
-BTN_UP
-
-Connect button to GND (using INPUT_PULLUP).
-
-7
-
-BTN_DOWN
-
-Connect button to GND (using INPUT_PULLUP).
-
-8
-
-BTN_LEFT
-
-Connect button to GND (using INPUT_PULLUP).
-
-9
-
-BTN_RIGHT
-
-Connect button to GND (using INPUT_PULLUP).
-
-10
-
-BTN_SELECT
-
-Connect button to GND (using INPUT_PULLUP).
+<img width="1577" height="1021" alt="image" src="https://github.com/user-attachments/assets/fe44b3cf-5626-46ba-bff8-6652378c097a" />
 
 Note: Since the button pins are configured with INPUT_PULLUP, the buttons should be wired between the specified Arduino pin and GND (Ground). Pressing the button pulls the pin LOW (digitalRead returns false).
 
